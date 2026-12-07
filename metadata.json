@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix Remix SpectraLab — Analyseur de Spectre DSP & Simulateur TP",
+  "description": "Interactive bilingual DSP spectrum analyzer, sampling & aliasing simulator, Fourier synthesizer, and low-pass filter lab for GSTR1 TP1 & TP2.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #fff7f5;
+    --bg-panel: #ffece8;
+    --bg-surface: #ffffff;
+    --border-hairline: #f0d5ce;
+    --grid-line: #f5e1dc;
+    --ink-primary: #311b24;
+    --ink-secondary: #73545b;
+    --mint-soft: #d7f3e7;
+    --mint-ink: #14533d;
+    --coral-soft: #ffe0d6;
+    --coral-ink: #c84b2c;
+    --pink-soft: #ffe3ec;
+    --pink-ink: #d6336c;
+    --sunny-soft: #fff2cc;
+    --sunny-ink: #a15c07;
+  }
+
+  html {
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom hairline range sliders in pink & summery telecom palette */
+input[type="range"].dsp-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: #f5d8d1;
+  outline: none;
+}
+
+input[type="range"].dsp-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #d6336c;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(214, 51, 108, 0.3);
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].dsp-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.14);
+}
+
+input[type="range"].dsp-slider.salmon::-webkit-slider-thumb {
+  background: #ee6c4d;
+  box-shadow: 0 1px 4px rgba(238, 108, 77, 0.32);
+}
+
+input[type="range"].dsp-slider.pink::-webkit-slider-thumb {
+  background: #d6336c;
+}
+
+input[type="range"].dsp-slider.mint::-webkit-slider-thumb {
+  background: #1f7a5c;
+  box-shadow: 0 1px 4px rgba(31, 122, 92, 0.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
