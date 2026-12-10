@@ -12,7 +12,7 @@ Réalisé par **El Maimouni Yasmine** & **Hafsa Igrouane**.
 - **Frontend & Moteur DSP actuel** : **TypeScript (ES2022)**, **React 19**, **Vite**, **Tailwind CSS v4** et **HTML5 Canvas**.
 - Tous les calculs numériques actuels (FFT exacte à $N$ points par Cooley-Tukey / Bluestein, fenêtrage de Hanning périodique avec correction de perte de crête, synthèse de Fourier, filtrage Butterworth bilinéaire et rééchantillonnage numérique) sont codés directement dans [`src/dsp/engine.ts`](src/dsp/engine.ts) sans boîte noire externe.
 
-### Architecture Python + NumPy + SciPy (si exigée par le professeur)
+### Architecture Python + NumPy + Scipy
 Si l'évaluation requiert l'usage de **Python**, l'interface SpectraLab est conservée à l'identique et communique avec le backend Python fourni dans [`python_dsp/`](python_dsp/) :
 
 ```text
