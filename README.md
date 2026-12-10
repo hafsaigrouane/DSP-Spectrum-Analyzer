@@ -1,4 +1,4 @@
-# SpectraLab — Analyseur de Spectre DSP & Simulateur TP/TD (GSTR1)
+# SpectraLab — Analyseur de Spectre DSP (GSTR1)
 
 Application pédagogique bilingue (FR/EN) dédiée aux Travaux Pratiques et Travaux Dirigés de **Traitement Numérique du Signal** (ENSA Tétouan · Filière GSTR1).
 
