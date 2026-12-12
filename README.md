@@ -4,6 +4,13 @@ Application pédagogique bilingue (FR/EN) dédiée aux Travaux Pratiques et Trav
 
 Réalisé par **El Maimouni Yasmine** & **Hafsa Igrouane**.
 
+## Accès au projet
+
+- [Lancer l’application interactive SpectraLab (GitHub Pages)](https://hafsaigrouane.github.io/DSP-Spectrum-Analyzer/)
+- [Consulter le code source](https://github.com/hafsaigrouane/DSP-Spectrum-Analyzer/tree/main)
+
+La démonstration en ligne utilise le moteur DSP TypeScript. Le backend Python est disponible dans le dépôt pour une exécution locale.
+
 ---
 
 ## 1. Langage actuel & Architecture hybride Python / SciPy
