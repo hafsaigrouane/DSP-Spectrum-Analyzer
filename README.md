@@ -1,16 +1,34 @@
-# SpectraLab — Analyseur de Spectre DSP (GSTR1)
+# DSP Spectrum Analyzer
 
-Application pédagogique bilingue (FR/EN) dédiée aux Travaux Pratiques et Travaux Dirigés de **Traitement Numérique du Signal** (ENSA Tétouan · Filière GSTR1).
+## 🤝 À propos du projet
 
-Réalisé par **El Maimouni Yasmine** & **Hafsa Igrouane**.
+Ce projet a été réalisé dans le cadre de notre formation en ingénierie, dans le cadre d’un travail collaboratif entre deux étudiantes.
 
-## Accès au projet
+L’objectif était de concevoir et de développer conjointement un analyseur de spectre numérique (*DSP Spectrum Analyzer*), en mettant en commun nos connaissances, nos compétences et nos idées.
 
-- [Lancer l’application interactive SpectraLab (GitHub Pages)](https://hafsaigrouane.github.io/DSP-Spectrum-Analyzer/)
+## 👩‍💻 Équipe du projet
+
+Ce travail a été mené conjointement par :
+
+- **Yasmine El Maimouni** — [GitHub](https://github.com/ElMaimouniYasmine-TP)
+- **Hafsa Igrouane** — [GitHub](https://github.com/hafsaigrouane)
+
+Les deux membres ont participé à la réalisation du projet, en collaborant tout au long des différentes étapes de son développement.
+
+## 🔗 Dépôts GitHub
+
+Le projet est également disponible sur le dépôt de notre collaboratrice :
+
+- [Dépôt de Yasmine](https://github.com/ElMaimouniYasmine-TP/DSP-Spectrum-Analyzer)
+- [Dépôt de Hafsa](https://github.com/hafsaigrouane/DSP-Spectrum-Analyzer)
+
+## 🌐 Démonstration en ligne
+
+- [Accéder à l’application DSP Spectrum Analyzer](https://elmaimouniyasmine-tp.github.io/DSP-Spectrum-Analyzer/)
+- [Accéder à la démonstration publiée depuis le dépôt de Hafsa](https://hafsaigrouane.github.io/DSP-Spectrum-Analyzer/)
 - [Consulter le compte rendu TNS (PDF)](Compte_rendu_TNS.pdf)
-- [Consulter le code source](https://github.com/hafsaigrouane/DSP-Spectrum-Analyzer/tree/main)
 
-La démonstration en ligne utilise le moteur DSP TypeScript. Le backend Python est disponible dans le dépôt pour une exécution locale.
+*Projet réalisé en collaboration dans le cadre de notre formation en ingénierie.*
 
 ---
 
