@@ -7,6 +7,7 @@ Réalisé par **El Maimouni Yasmine** & **Hafsa Igrouane**.
 ## Accès au projet
 
 - [Lancer l’application interactive SpectraLab (GitHub Pages)](https://hafsaigrouane.github.io/DSP-Spectrum-Analyzer/)
+- [Consulter le compte rendu TNS (PDF)](Compte_rendu_TNS.pdf)
 - [Consulter le code source](https://github.com/hafsaigrouane/DSP-Spectrum-Analyzer/tree/main)
 
 La démonstration en ligne utilise le moteur DSP TypeScript. Le backend Python est disponible dans le dépôt pour une exécution locale.
